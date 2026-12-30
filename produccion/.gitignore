@@ -1,0 +1,6 @@
+modelos/
+fuente/
+vistas/
+__pycache__/
+*.mix.wav
+/[0-9]*.wav
