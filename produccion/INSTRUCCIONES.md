@@ -17,8 +17,8 @@ Cada lunes: 3 videos nuevos y programados.
 
 ## Programar (Metricool, zona Europe/Madrid)
 - Mirar antes `getScheduledPosts`: no duplicar, y no poner dos videos el mismo día en la misma red.
-- Huecos: los siguientes miércoles, jueves y viernes libres de cada red. YouTube 16:00, TikTok 18:00.
-- No publicar en Instagram (la cuenta enlazada es personal) salvo que la persona lo pida.
+- Huecos: los siguientes miércoles, jueves y viernes libres de cada red. Instagram 10:00, YouTube 16:00, TikTok 18:00.
+- Instagram: instagramData type REEL, showReelOnFeed true, isAiGenerated true.
 - media: https://raw.githubusercontent.com/Concedidopero/concedidopero-videos/videos/<archivo>.mp4
 - YouTube: type short, privacy public, category COMEDY, madeForKids false, isAiGeneratedContent true; texto con #Shorts.
 - TikTok: privacyOption PUBLIC_TO_EVERYONE, isAigc true.
