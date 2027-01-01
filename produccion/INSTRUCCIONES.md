@@ -8,7 +8,9 @@ Cada lunes: 3 videos nuevos y programados.
 ## Crear
 1. Elegir 3 temas nuevos (ver «Usados» abajo; no repetir deseos). Todo original: nada copiado de otros canales,
    marcas, canciones ni personajes ajenos. Humor para público general.
-2. En `code/scripts.py`, añadir `V['NN-slug'] = [INTRO] + _w(...)*3 + [OUTRO]` como los videos 4-6.
+2. En `code/scripts.py`, añadir `V['NN-slug'] = _w(...)*3 + [OUTRO]`. **Sin INTRO** (desde la tanda del 4 de enero, para enganchar):
+   la primera frase es ya el deseo, la más llamativa de las tres historias, y en menos de 8 segundos se ve la trampa.
+   Duración 30-45 s. Variar cada video (escenarios, ritmo, tipo de giro, a veces 2 historias) para que no parezcan hechos en serie.
 3. En un archivo nuevo `code/scenes_<letra>.py`, dibujar las escenas, con `SCENES.update` y `EXTRA_TAIL.update` (modelo: scenes_b.py).
 4. `python3 produccion/voz.py NN-slug`  (reescribir las líneas marcadas REVISAR)
 5. `python3 produccion/vista.py NN-slug`  y mirar la hoja: textos cortados, cosas tapadas, símbolos que no se dibujan.
